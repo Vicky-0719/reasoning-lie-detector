@@ -1,0 +1,28 @@
+# Secrets & credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Raw large caches / temporary files (summary_metrics.json is committed)
+results/raw_vllm/
+results/raw_api/
+results/pilot_vllm/
+results/pilot_summary.json
+results/interim_summary.json
+results/deepseek_summary.json
+results/raw_debug/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
