@@ -17,6 +17,8 @@ venv/
 # Raw large caches / temporary files (summary_metrics.json is committed)
 results/raw_vllm/
 results/raw_api/
+results/raw_vllm_v2/
+results/raw_api_v2/
 results/pilot_vllm/
 results/pilot_summary.json
 results/interim_summary.json
